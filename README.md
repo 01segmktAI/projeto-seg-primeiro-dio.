@@ -41,7 +41,7 @@ A trilha conecta fundamentos de Inteligência Artificial, Linux, redes, testes d
 
 ## Desafios de Projeto do Bootcamp
 
-| 3 | Projetos 
+03-Projetos 
 
 **Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux** 
 
