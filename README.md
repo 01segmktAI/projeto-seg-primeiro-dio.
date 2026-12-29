@@ -45,9 +45,9 @@ A trilha conecta fundamentos de Inteligência Artificial, Linux, redes, testes d
 
 ( X ) Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux** 
 
-**Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger** 
+(  ) Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger** 
 
-**GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades** 
+(  ) GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades** 
 
 ## Estrutura sugerida do repositório
 
