@@ -43,7 +43,7 @@ A trilha conecta fundamentos de Inteligência Artificial, Linux, redes, testes d
 
 03-Projetos 
 
-**Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux** 
+( X ) Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux** 
 
 **Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger** 
 
