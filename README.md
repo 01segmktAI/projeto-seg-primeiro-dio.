@@ -41,12 +41,10 @@ A trilha conecta fundamentos de Inteligência Artificial, Linux, redes, testes d
 
 ## Desafios de Projeto do Bootcamp
 
-| # | Projeto | Carga horária | Status |
-|---|---------|---------------|--------|
-| 1 | **Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux** |
-| 2 | **Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger** | 
-| 3 | **GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades** | 
-
+| # | Projetos 
+| 1 | **Simulando um Ataque de Brute Force de Senhas com Medusa e Kali Linux** 
+| 2 | **Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger** 
+| 3 | **GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades** 
 ---
 
 ## Estrutura sugerida do repositório
