@@ -48,7 +48,6 @@ A trilha conecta fundamentos de Inteligência Artificial, Linux, redes, testes d
 **Simulando um Malware de Captura de Dados Simples em Python e Aprendendo a se Proteger** 
 
 **GuardAI: Agente Inteligente para Cibersegurança e Análise de Vulnerabilidades** 
----
 
 ## Estrutura sugerida do repositório
 
